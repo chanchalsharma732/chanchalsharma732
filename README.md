@@ -27,3 +27,10 @@
 ---
 
 ⭐ Eager to learn, build projects, and grow as a developer.
+🌟 Featured Projects
+
+- 🧮 Calculator → https://github.com/chanchalsharma732/calculator
+- ✅ To-Do List → https://github.com/chanchalsharma732/todo-list
+- 📄 Resume Website → https://github.com/chanchalsharma732/resume-website
+- 🌦️ Weather App → https://github.com/chanchalsharma732/weather-app
+- 🌐 Live Demo → https://chanchalsharma732.github.io/weather-app
